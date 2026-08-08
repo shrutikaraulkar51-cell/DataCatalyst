@@ -1,0 +1,113 @@
+📊 Excel 50 Questions Assignment
+
+This repository contains a collection of 50 Excel practice questions and assignments designed to improve practical knowledge of Excel formulas, functions, data analysis, lookup functions, conditional calculations, and other commonly used Excel techniques.
+The assignments are based on a common Master Data sheet and contain practical questions that require solving problems using Excel formulas and functions.
+
+📁 Repository Contents
+File	Description
+50Question Excel Assignments test - Solved.xlsx	Complete workbook containing the questions along with solved formulas/answers
+50Question Excel Assignments blank workbook - Questions Only.xlsx	Blank/practice version containing only the questions and required data, without solutions
+README.md	Documentation and instructions for the repository
+📝 About the Assignment
+
+The workbook contains 50 Excel questions, covering topics such as:
+
+Text functions
+LEFT
+RIGHT
+LEN
+FIND
+IF
+SUMIF
+COUNTIF
+COUNTIFS
+SUMIFS
+VLOOKUP
+MATCH
+INDEX
+Conditional calculations
+Date-based calculations
+Data lookup and retrieval
+Agent and branch-level analysis
+Working with multiple criteria
+Retrieving data from other sources
+Dynamic calculations
+Practical business-data analysis
+
+The workbook uses a common Master_Data sheet as the source for several questions.
+
+📂 Workbook Structure
+Master_Data
+This sheet contains the source dataset used throughout the assignments.
+
+Example fields include:
+Agent ID
+Agent Name
+Join Date
+Status
+GO
+Reporting To SM ID
+Reporting To SM Name
+Role
+Branch Group
+Target
+Achieved
+Question Sheets
+
+The workbook contains individual sheets for the Excel questions, such as:
+Q1
+Q3
+Q5
+Q6
+Q7
+...
+Q50
+Each question sheet provides the required instructions, data, and/or reference information needed to complete the assignment.
+
+🎯 Questions Only Version:unsolved 
+The Questions Only workbook is provided specifically for practice and assessment.
+
+It contains:
+Question numbers
+Question instructions
+Required source/reference data
+Blank cells where the user is expected to enter formulas or answers
+
+It does not contain the completed formulas or solutions.
+
+This version can be used for:
+
+Excel practice
+Self-assessment
+Training
+Interviews
+Skill assessments
+Classroom assignments
+Excel formula practice
+✅ Solved Version
+
+The Solved workbook contains completed formulas and answers for the questions.
+It can be used as a reference after attempting the questions independently.
+
+Recommended approach: Try the Questions Only workbook first and use the Solved workbook only to verify your answers.
+
+💡 Learning Objective
+
+The main objective of this assignment is to develop hands-on Excel problem-solving skills rather than simply memorizing formulas.
+After completing these questions, you should have better practical experience with:
+
+Excel Functions
+     ↓
+Data Lookup
+     ↓
+Conditional Calculations
+     ↓
+Text Manipulation
+     ↓
+Data Analysis
+     ↓
+Business Reporting
+
+📌 Important Note
+The Questions Only workbook is intentionally kept blank in the answer/formula areas.
+The Solved workbook should be treated as the answer key and reference material.
