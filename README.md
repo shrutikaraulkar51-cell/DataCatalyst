@@ -15,3 +15,4 @@ The dataset tracks diverse modern and traditional payment channels used by custo
 1.Supermarket_sales : The core raw data table containing all transactional records.
 2.Dashboard : visual metrics overview summarizing store performance.
 3.Sheet : Summary pivot tables mapping total sales by date, category, payment method, and unit prices.
+50 Excel based questions.readme
